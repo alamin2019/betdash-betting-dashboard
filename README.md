@@ -213,7 +213,7 @@ The project uses Next.js 15 with Turbopack for faster development builds. Config
 ## 🚀 Deployment
 
 ### Vercel (Recommended)
-1. Push your code to GitHub
+d le1. Push your code to GitHub
 2. Connect your repository to Vercel
 3. Deploy with zero configuration
 
